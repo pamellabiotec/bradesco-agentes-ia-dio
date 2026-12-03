@@ -1,0 +1,57 @@
+name: Sync Kanban
+
+on:
+  push:
+    paths:
+      - 'materiais/**'
+      - 'KANBAN.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-kanban-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check GitHub CLI authentication
+        env:
+          GH_TOKEN: ${{ secrets.KANBAN_PROJECT_TOKEN }}
+        run: gh auth status
+
+      - name: Synchronize Kanban
+        env:
+          GH_TOKEN: ${{ secrets.KANBAN_PROJECT_TOKEN }}
+          GH_PROJECT_NUMBER: ${{ vars.KANBAN_PROJECT_NUMBER }}
+          GH_PROJECT_OWNER: ${{ github.repository_owner }}
+          GH_REPOSITORY: ${{ github.repository }}
+          BEFORE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python scripts/sync_kanban.py
+
+      - name: Commit Kanban changes
+        if: success()
+        run: |
+          if ! git diff --quiet -- KANBAN.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add KANBAN.md
+            git commit -m 'docs: sync kanban progress [skip ci]'
+            git push
+          fi
