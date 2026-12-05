@@ -9,7 +9,10 @@ Esta pasta reúne minhas anotações de estudo do Bootcamp **Bradesco - Agentes 
 ## 🗂️ Índice por Módulo
 
 ### 1. Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes
-- [Como a Inteligência Artificial Nasceu](./01-fundamentos-ia-moderna/como-a-ia-nasceu.md)
+- Aula 1: [Como a Inteligência Artificial Nasceu](./01-fundamentos-ia-moderna/como-a-ia-nasceu.md)
+- Aula 2: [Como uma Inteligencia Artificial é treinada e o que são LLMs](./01-fundamentos-ia-moderna/como-uma-ia-e-treinada.md)
+- Aula 3: [Entendendo Deep Learning](./01-fundamentos-ia-moderna/entendendo-deep-learning.md)
+
 
 ### 2. Instruindo Agentes: Engenharia de Prompt e Modelos de Linguagem
 - *(Em breve)*

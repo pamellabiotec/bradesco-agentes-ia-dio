@@ -10,7 +10,9 @@
 
 ## 🎥 Vídeo da Aula
 
+```html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fqKZZcLj2Ps?si=OWeOnYTj3iVrkryj" title="Como a Inteligência Artificial Nasceu" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; allowfullscreen></iframe>
+```
 
 ---
 
