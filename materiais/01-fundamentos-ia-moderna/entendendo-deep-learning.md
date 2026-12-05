@@ -30,7 +30,7 @@
 
 *Registre aqui as explicações principais, exemplos, analogias e trechos de código:*
 
-* **Ponto 1:** Na trilha *Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes* (na aula *Entendendo Deep Learning*, dentro do módulo *Introdução a Inteligência Artificial* na [DIO](https://www.youtube.com/channel/UCMxqhdELkftE8DuBZiwdPfg)), o *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
+* **Ponto 1:** Na trilha *Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes* nessSa aula *Entendendo Deep Learning*, dentro do módulo *Introdução a Inteligência Artificial* na [DIO](https://www.youtube.com/channel/UCMxqhdELkftE8DuBZiwdPfg), o *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
 * **Ponto 2:** Esses modelos aprendem ajustando pesos por meio de tentativa, medição de erro e otimização, servindo de base para grandes modelos de linguagem (LLMs), sistemas generativos e agentes que atuam sobre esse repertório aprendido.
 
 * **Exemplo prático / Código:**
@@ -48,7 +48,7 @@
 
 *Escreva com suas próprias palavras o que você aprendeu nesta aula:*
 
-> Nesta aula sobre *Deep Learning* no módulo de Introdução à Inteligência Artificial da DIO, compreendi como redes neurais profundas aprendem padrões complexos a partir de dados ajustando parâmetros internos para reduzir erros e generalizar para novos exemplos. Essa base sustenta os avanços em LLMs, IA generativa e agentes inteligentes que vêm sendo explorados na trilha.)), o *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
+> Nesta aula sobre *Deep Learning* no módulo de Introdução à Inteligência Artificial da DIO, compreendi como redes neurais profundas aprendem padrões complexos a partir de dados ajustando parâmetros internos para reduzir erros e generalizar para novos exemplos. Essa base sustenta os avanços em LLMs, IA generativa e agentes inteligentes que vêm sendo explorados na trilha. O *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
 
 ---
 
