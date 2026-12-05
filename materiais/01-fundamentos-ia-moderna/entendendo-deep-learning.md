@@ -15,30 +15,40 @@
 ---
 
 ## 🔑 Palavras-chave e Perguntas (Coluna de Tópicos)
+
 *Anote aqui termos importantes, dúvidas que surgiram ou perguntas para revisar depois:*
-- O que é ...?
-- Qual a diferença entre ... e ...?
-- Palavra-chave 1:
-- Palavra-chave 2:
+
+* O que é *Deep Learning* e como ele se diferencia do *Machine Learning* tradicional?
+* Qual a diferença entre redes neurais profundas, LLMs e IA Generativa?
+* Palavra-chave 1: **Deep Learning** (redes neurais artificiais com múltiplas camadas ocultas)
+* Palavra-chave 2: **Generalização e Pesos** (ajuste de parâmetros para lidar com dados inéditos)
+
 
 ---
 
 ## 📖 Notas da Aula (Área Principal)
+
 *Registre aqui as explicações principais, exemplos, analogias e trechos de código:*
 
-- **Ponto 1:** 
-- **Ponto 2:** 
-- **Exemplo prático / Código:**
-  ```python
-  # Seu código ou anotação aqui
-  ```
+* **Ponto 1:** Na trilha *Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes* (na aula *Entendendo Deep Learning*, dentro do módulo *Introdução a Inteligência Artificial* na [DIO](https://www.youtube.com/channel/UCMxqhdELkftE8DuBZiwdPfg)), o *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
+* **Ponto 2:** Esses modelos aprendem ajustando pesos por meio de tentativa, medição de erro e otimização, servindo de base para grandes modelos de linguagem (LLMs), sistemas generativos e agentes que atuam sobre esse repertório aprendido.
+
+* **Exemplo prático / Código:**
+```python
+# Ideia central do ciclo de aprendizado em uma rede neural (esquema conceitual):
+# 1. Entrada (x) -> previsão do modelo (y_pred)
+# 2. Erro = loss(y_pred, y_real)
+# 3. Atualizar pesos na direção que reduz o erro
+
+```
 
 ---
 
 ## 📌 Resumo (Síntese em 3 a 5 linhas)
+
 *Escreva com suas próprias palavras o que você aprendeu nesta aula:*
 
-> 
+> Nesta aula sobre *Deep Learning* no módulo de Introdução à Inteligência Artificial da DIO, compreendi como redes neurais profundas aprendem padrões complexos a partir de dados ajustando parâmetros internos para reduzir erros e generalizar para novos exemplos. Essa base sustenta os avanços em LLMs, IA generativa e agentes inteligentes que vêm sendo explorados na trilha.)), o *Deep Learning* aprofunda o aprendizado de máquina usando arquiteturas em camadas para extrair representações hierárquicas de dados complexos (como texto, imagem e áudio) sem depender tanto de engenharia manual de atributos.
 
 ---
 
