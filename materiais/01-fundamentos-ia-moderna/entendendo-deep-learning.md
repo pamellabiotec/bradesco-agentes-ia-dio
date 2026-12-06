@@ -1,4 +1,4 @@
-# 📝 Anotações (Método Cornell)
+# 📝 Anotações da aula 3 - Entendendo Deep Learning
 
 - **Bootcamp:** Bradesco - Agentes de IA do Zero à Prática
 - **Módulo:** [Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes]

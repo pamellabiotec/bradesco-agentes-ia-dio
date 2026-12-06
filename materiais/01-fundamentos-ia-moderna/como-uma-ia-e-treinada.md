@@ -1,4 +1,4 @@
-# 📝 Anotações (Método Cornell)
+# 📝 Anotações da aula 2 - Como uma Inteligencia Artificial é treinada e o que são LLMs
 
 - **Bootcamp:** Bradesco - Agentes de IA do Zero à Prática
 - **Módulo:** [Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes]
