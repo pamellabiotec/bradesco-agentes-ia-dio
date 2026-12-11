@@ -13,8 +13,8 @@ Repositório de estudos, anotações, práticas e entregas do Bootcamp **Bradesc
 ### Semanas 1 e 2 (03/12 – 17/12): Base de IA e Instruindo Agentes
 - [x] Boas-vindas ao Bradesco Agentes de IA do Zero à Prática (1h)
 - [x] DIO Agent: Nunca Mais Estude Sozinho (1h)
-- [ ] Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes (2h)
-- [ ] Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes) (2h)
+- [x] Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes (2h)
+- [x] Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes) (2h)
 - [ ] Introdução à Engenharia de Prompts (1h)
 - [ ] Live de Lançamento da Experiência Bradesco (Mentoria/Live)
 - [ ] **Instruindo Agentes: Engenharia de Prompt e Modelos de Linguagem** (4 atividades)

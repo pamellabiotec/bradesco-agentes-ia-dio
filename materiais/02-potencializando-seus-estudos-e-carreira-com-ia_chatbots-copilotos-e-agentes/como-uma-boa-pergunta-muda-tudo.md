@@ -1,10 +1,10 @@
-# 📝 Anotações da aula 2 - Como uma boa pergunta munda tudo
+# 📝 Anotações da aula 2 - Como uma boa pergunta muda tudo
 
 - **Bootcamp:** Bradesco - Agentes de IA do Zero à Prática
 - **Módulo:** [Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes)]
 - **Curso:** [De Chatbots a Agentes, o Caminho que Vamos Percorrer]
 - **Seção:** [Pergunte e Receba Respostas Inteligentes (Chatbots)]
-- **Aula:** [Como uma boa pergunta munda tudo]
+- **Aula:** [Como uma boa pergunta muda tudo]
 - **Data:** 06/12/2026
 
 ---

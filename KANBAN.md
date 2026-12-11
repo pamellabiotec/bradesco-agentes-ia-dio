@@ -1,7 +1,6 @@
 # 📌 Kanban — Bradesco Agentes de IA (DIO)
 
 ## 📥 A Fazer (Backlog)
-- [ ] Potencializando Seus Estudos e Carreira com IA (2h)
 - [ ] Introdução à Engenharia de Prompts (1h)
 - [ ] Live de Lançamento da Experiência Bradesco
 - [ ] Instruindo Agentes: Engenharia de Prompt e Modelos de Linguagem (4 atividades)
@@ -15,13 +14,19 @@
 - [ ] **Projeto Final:** Documentar no `projeto-final/README.md` e entregar na DIO
 
 ## 🔄 Em Andamento (Doing)
-- [ ] Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes (2h)
-	- [x] Aula 1 - Como a Inteligência Artificial Nasceu
-	- [ ] Aula 2 - Como uma Inteligencia Artificial é treinada e o que são LLMs
-	- [ ] Aula 3 - Entendendo Deep Learning
-	- [ ] Aula 4 - A Era das IAs Generativas
+- [ ] Potencializando Seus Estudos e Carreira com IA (2h)
+	- [x] Aula 1: Sua Jornada com IA Começa Aqui
+	- [x] Aula 2: Como uma boa pergunta muda tudo
+	- [x] Aula 3: Descobrindo o Seu Caminho na Tecnologia
+	- [x] Teste de conhecimento
+	- [ ] Aula 4: Quando a IA Entra no Seu Fluxo de Trabalho
+	- [ ] Aula 5: Estruturando seu Plano com Sugestões em Tempo Real
+	- [ ] Aula 6: Escrevendo Emails e Código com Sugestões em Tempo Real
+
+
 
 ## ✅ Concluído (Done)
 - [x] DIO Agent: Nunca Mais Estude Sozinho (1h)
 - [x] Boas-vindas ao Bradesco Agentes de IA do Zero à Prática (1h)
 - [x] Criar repositório no GitHub (`bradesco-agentes-ia-dio`)
+- [x] Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes (2h)
