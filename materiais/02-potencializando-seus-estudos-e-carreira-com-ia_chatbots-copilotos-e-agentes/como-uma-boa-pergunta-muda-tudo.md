@@ -22,7 +22,7 @@ Anote aqui termos importantes, dúvidas que surgiram ou perguntas para revisar d
 - 3. O que significa a sigla LLM (Large Language Model)?
 
 - Palavra-chave 1: Linguagem Natural (comunicação em texto comum, como o português).
-- Palavra-chave 2: Prompt (conjunto de instruções, contexto e detalhes enviados à IA).
+- Palavra-chave 2: *Prompt* (conjunto de instruções, contexto e detalhes enviados à IA).
 - Palavra-chave 3: LLMs / Grandes Modelos de Linguagem (modelos de IA que processam os prompts e geram respostas).
 
 
@@ -57,7 +57,7 @@ Exemplo prático / Comparação de Prompts:
 
 ## 📌 Resumo (Síntese em 3 a 5 linhas)
 
-> Os chatbots funcionam como consultores especializados disponíveis 24 horas por dia, reagindo a perguntas feitas em linguagem natural com o poder dos LLMs (Large Language Models). Como não existe mágica, a qualidade das respostas depende diretamente da qualidade do prompt — o conjunto de instruções e contexto enviado à IA. Assim como ao perguntar algo a um professor, quanto mais clara, detalhada e bem fundamentada for a pergunta, mais precisa e útil será a resposta.
+> Os chatbots funcionam como consultores especializados disponíveis 24 horas por dia, reagindo a perguntas feitas em linguagem natural com o poder dos LLMs (Large Language Models). Como não existe mágica, a qualidade das respostas depende diretamente da qualidade do *prompt* — o conjunto de instruções e contexto enviado à IA. Assim como ao perguntar algo a um professor, quanto mais clara, detalhada e bem fundamentada for a pergunta, mais precisa e útil será a resposta.
 
 ---
 

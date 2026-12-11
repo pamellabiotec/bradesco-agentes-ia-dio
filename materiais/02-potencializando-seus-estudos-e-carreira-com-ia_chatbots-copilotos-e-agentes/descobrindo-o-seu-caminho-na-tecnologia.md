@@ -45,6 +45,6 @@
 
   > Nesta aula do módulo sobre chatbots, o foco é usar assistentes de IA com busca na web para investigar opções de carreira em tecnologia a partir das suas afinidades e experiências anteriores. O exemplo exibido no ChatGPT ilustra como repertórios ligados a comportamento humano, organização visual e desenho técnico podem se conectar a áreas como UX Research / UX Design e Product Design. É uma abordagem prática para transformar interesses dispersos em direcionamentos concretos para estudar e explorar.
 
-  ✅ Próximo Passo / Revisão
+## ✅ Próximo Passo / Revisão
   [ ] Revisar as perguntas da coluna de tópicos em 24h–48h
-  [ ] Testar o exemplo prático na pasta praticas/ (ou adaptar o prompt para suas próprias áreas de interesse e fazer o Questionário: Pergunte e Receba Respostas Inteligentes (Chatbots) na DIO)
+  [ ] Testar o exemplo prático na [pasta](./praticas/) (ou adaptar o prompt para suas próprias áreas de interesse e fazer o Questionário: Pergunte e Receba Respostas Inteligentes (Chatbots) na DIO)

@@ -1,16 +1,16 @@
-# 📝 Anotações (Método Cornell)
+# 📝 Anotações da aula 5 - Estruturando seu Plano com Sugestões em Tempo Real
 
 - **Bootcamp:** Bradesco - Agentes de IA do Zero à Prática
-- **Módulo:** [Nome do Módulo]
-- **Curso:** [Nome do Curso]
-- **Aula:** [Nome da Aula]
-- **Data:** DD/MM/AAAA
+- **Módulo:** [Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes)]
+- **Curso:** [De Chatbots a Agentes, o Caminho que Vamos Percorrer]
+- **Seção:** [Trabalhe Lado a Lado (Copilotos)]
+- **Aula:** [Estruturando seu Plano com Sugestões em Tempo Real]
+- **Data:** 11/12/2026
 
 ---
 
 ## 🎥 Vídeo / Material de Referência
-> *(Opcional: cole aqui o link da aula ou o `<iframe>` do YouTube)*
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IhicTPQelHA?si=toUr8jV9AK63JCy2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ---
 
 ## 🔑 Palavras-chave e Perguntas (Coluna de Tópicos)
