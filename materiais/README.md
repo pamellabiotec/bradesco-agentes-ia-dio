@@ -14,20 +14,27 @@ Esta pasta reúne minhas anotações de estudo do Bootcamp **Bradesco - Agentes 
 - Aula 3: [Entendendo Deep Learning](./01-fundamentos-ia-moderna/entendendo-deep-learning.md)
 - Aula 4: [A Era das IAs Generativas](./01-fundamentos-ia-moderna/a-era-das-iag.md)
 
-### 2. Instruindo Agentes: Engenharia de Prompt e Modelos de Linguagem
+### 2. Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes)
+- Aula 1: [Sua Jornada com IA Começa Aqui](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/sua-jornada-com-ia-comeca-aqui.md)
+- Aula 2: [Como uma boa pergunta munda tudo](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/como-uma-boa-pergunta-munda-tudo.md)
+- Aula 3: [Descobrindo o Seu Caminho na Tecnologia](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/descobrindo-o-seu-caminho-na-tecnologia.md)
+- Aula 4: [Quando a IA Entra no Seu Fluxo de Trabalho](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/quando-a-ia-entra-no-seu-fluxo-de-trabalho.md)
+
+### 3. Instruindo Agentes: Engenharia de Prompt e Modelos de Linguagem
 - *(Em breve)*
 
-### 3. Dados para o Agente: SQL e Copiloto
+### 4. Dados para o Agente: SQL e Copiloto
+Python: A Linguagem em que o Agente é Escrito
 - *(Em breve)*
 
-### 4. Python: A Linguagem em que o Agente é Escrito
+### 5. 
 - *(Em breve)*
 
-### 5. Do Script ao Processo: Estruturas e Automação em Python
+### 6. Do Script ao Processo: Estruturas e Automação em Python
 - *(Em breve)*
 
-### 6. Criando Agentes de IA com CrewAI
-- *(Em breve)*
+### 7. Criando Agentes de IA com CrewAI
+- *(Em breve)* 
 
-### 7. Do Agente ao Produto: Construindo com Lovable
+### 8. Do Agente ao Produto: Construindo com Lovable
 - *(Em breve)* 

@@ -42,12 +42,12 @@ Apesar de ser altamente personalizado, o Gem ainda é reativo. Ele não sai exec
 - **Exemplos práticos:**
 
 1. Chatbots (App Gemini): Ideal para brainstorming rápido e criação de materiais do zero, sem acesso prévio aos seus arquivos.
-  ```prompt -
+  ```text
   Crie 3 ideias de atividades práticas e interativas para ensinar frações a alunos do 5º ano do Ensino Fundamental, utilizando materiais recicláveis que eles possam trazer de casa.
   ```
 
 2. Gems (Gemini Customizado): Ideal para tarefas recorrentes que exigem regras rígidas, como o alinhamento com a BNCC ou o plano pedagógico da sua escola (previamente anexados ao Gem).
-  ```prompt -
+  ```text
 # Instrução prévia no Gem: Você é um coordenador pedagógico especialista na BNCC. Use o PDF do currículo da escola anexado como base.
 
 # Prompt na rotina:
@@ -55,20 +55,20 @@ Gere um plano de aula de 50 minutos sobre "Ciclo da Água" para o 4º ano, lista
   ```
 
 3. Copilotos (Gemini integrado no Google Docs, Slides ou Gmail): Ideal para trabalhar lado a lado com o conteúdo que já está aberto na sua tela, adaptando textos ou criando recursos visuais no momento da edição.
-  ```prompt -
+  ```text
 # Dentro de um Google Docs contendo um texto complexo sobre a Revolução Industrial:
 Reescreva os três primeiros parágrafos deste documento adaptando o vocabulário para alunos com dislexia e TDAH, usando frases curtas, tópicos e negrito nas palavras-chave.
   ```  
 
 4. Agentes (Fluxos automatizados no Workspace / Google Workspace Studio): Ideal para delegar processos de ponta a ponta que cruzam dados entre ferramentas diferentes (Planilhas, Formulários, Google Sala de Aula e Gmail) sem intervenção manual.
-  ```prompt -
+  ```text
   Monitore a planilha de respostas do "Simulado de História" no Google Forms. Para cada aluno que tirar nota abaixo de 6,0, crie um rascunho de e-mail no meu Gmail para os responsáveis com o relatório de erros e envie uma lista de exercícios de reforço diretamente no Google Sala de Aula desse aluno.
   ```
 
 ---
 
 ## 📌 Resumo (Síntese em 3 a 5 linhas)
-> Aprendi que existe por enquanto três níveis básicos de IAs: chatboats, copilotos e agentes. 
+> Aprendi que existe por enquanto três níveis básicos de IAs: chatbots, copilotos e agentes. 
 
 ---
 
