@@ -16,7 +16,7 @@ Esta pasta reúne minhas anotações de estudo do Bootcamp **Bradesco - Agentes 
 
 ### 2. Potencializando Seus Estudos e Carreira com IA (Chatbots, Copilotos e Agentes)
 - Aula 1: [Sua Jornada com IA Começa Aqui](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/sua-jornada-com-ia-comeca-aqui.md)
-- Aula 2: [Como uma boa pergunta munda tudo](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/como-uma-boa-pergunta-munda-tudo.md)
+- Aula 2: [Como uma boa pergunta munda tudo](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/como-uma-boa-pergunta-muda-tudo.md)
 - Aula 3: [Descobrindo o Seu Caminho na Tecnologia](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/descobrindo-o-seu-caminho-na-tecnologia.md)
 - Aula 4: [Quando a IA Entra no Seu Fluxo de Trabalho](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/quando-a-ia-entra-no-seu-fluxo-de-trabalho.md)
 - Aula 5: [Estruturando seu Plano com Sugestões em Tempo Real](./02-potencializando-seus-estudos-e-carreira-com-ia_chatbots-copilotos-e-agentes/estruturando-seu-plano.md)

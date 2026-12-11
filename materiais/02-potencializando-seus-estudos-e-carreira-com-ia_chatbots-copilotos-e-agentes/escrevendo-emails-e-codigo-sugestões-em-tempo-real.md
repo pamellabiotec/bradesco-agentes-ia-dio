@@ -31,6 +31,7 @@
 - **Cenário 1 — Escrita e Revisão de E-mails no Gmail:**
   - **Sugestões em tempo real (*Autocomplete* com IA):** Ao começar a digitar um e-mail (ex.: *"Oi, pessoal da DIO... Venho por meio deste..."*), o próprio Gmail antecipa trechos de frase que podem ser aceitos pressionando `Tab`. Antes visto apenas como autocompletar simples, hoje já incorpora inteligência artificial contextual.
   - **Refinamento e reestruturação:** Após escrever um rascunho solto e pouco fluido, o Gmail oferece a opção de revisar/melhorar o texto (novamente acionada com `Tab`), reestruturando a mensagem para um tom mais formal, coeso e bem escrito.
+
 - **Cenário 2 — Programação com Copiloto de Código no VS Code (Python):**
   - **Comentário como Prompt:** Mesmo sem conhecimento avançado na linguagem, ao escrever um comentário claro do que precisa ser feito (um `TODO`), o copiloto integrado à IDE entende a intenção e sugere o código linha a linha.
   - **Interação passo a passo:** A cada `Tab` e `Enter`, o copiloto sugere a criação das variáveis, o cálculo da soma e a impressão do resultado. Quanto mais claro for o objetivo definido no comentário, mais assertiva é a entrega da IA.
@@ -38,6 +39,7 @@
   - Ao longo da prática, exploramos copilotos em três frentes distintas: **Google Docs** (criação e refinamento de documento com contexto), **Gmail** (escrita e melhoria de e-mails) e **VS Code** (geração de código a partir de comentários).
 - **O Fator Humano (Prompt + Curadoria):**
   - Em qualquer ferramenta (chatbots, copilotos ou agentes), o **prompt** (a clareza da informação fornecida) e a **curadoria humana** (revisar, direcionar e refinar as sugestões) são indispensáveis para extrair produtividade e assertividade reais.
+
 - **Exemplo prático / Código:**
   ```python
   # Exemplo demonstrado no VS Code:
